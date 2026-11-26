@@ -5,7 +5,7 @@ import { Palette, Compass } from 'lucide-react';
 export const About: React.FC = () => {
   return (
     <section id="about" className="py-24 relative bg-[#FFFFFF] border-t border-[#E5E5E5] overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="mb-14 text-center relative">
           <div className="hidden sm:block absolute right-8 top-0 opacity-70">

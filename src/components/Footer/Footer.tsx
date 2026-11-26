@@ -14,7 +14,7 @@ export const Footer: React.FC = () => {
 
   return (
     <footer className="relative bg-[#FAFAFA] border-t border-[#E5E5E5] py-12 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col sm:flex-row items-center justify-between gap-6">
         {/* Left: Heading & Tagline */}
         <div className="text-center sm:text-left">
           <div className="font-heading text-base font-bold text-[#111111] tracking-wider">

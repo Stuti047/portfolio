@@ -32,7 +32,7 @@ export const Hero: React.FC = () => {
     if (!activeWindow) return null;
 
     return (
-      <div className={`w-full max-w-xl ${wrapperClassName}`}>
+      <div className={`w-full max-w-lg ${wrapperClassName}`}>
         <FloatingWindow
           id={activeWindow}
           title={activeWindow}
@@ -126,7 +126,7 @@ export const Hero: React.FC = () => {
         <StarCreature size={48} />
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 w-full">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 w-full">
         {/* Top Editorial Sketchbook Bar */}
         <div className="mb-6 flex flex-wrap items-center justify-between gap-2.5 font-mono text-xs text-[#555555] bg-[#FAFAFA] border border-[#E5E5E5] px-3.5 sm:px-4 py-2 rounded-xl">
           <div className="flex items-center gap-2">
@@ -155,7 +155,7 @@ export const Hero: React.FC = () => {
         </div>
 
         {/* Layout Grid: Desktop 2-column | Mobile Vertically Flowing */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
           {/* Left Column (Desktop) / Introductory Content (Mobile) */}
           <div className="lg:col-span-7 flex flex-col justify-center">
             {/* Minimal Category Pill */}
@@ -165,39 +165,39 @@ export const Hero: React.FC = () => {
             </div>
 
             {/* Main Heading: STUTI JAIN */}
-            <h1 className="font-heading text-3xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-[#111111] leading-none mb-3">
+            <h1 className="font-heading text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[#111111] leading-none mb-3">
               STUTI JAIN
             </h1>
 
             {/* Tagline */}
-            <div className="mb-3 sm:mb-4">
-              <span className="font-handwritten text-lg sm:text-2xl text-[#111111] tracking-wide inline-block transform -rotate-1 leading-snug">
+            <div className="mb-3 sm:mb-3.5">
+              <span className="font-handwritten text-base sm:text-xl text-[#111111] tracking-wide inline-block transform -rotate-1 leading-snug">
                 "Exploring the interesting, learning the unexpected, and creating along the way."
               </span>
             </div>
 
             {/* Handwritten Exploring Annotation */}
-            <div className="mb-4 inline-flex items-center gap-1.5 font-handwritten text-xs sm:text-sm text-[#555555] bg-[#F7F7F7] border border-dashed border-[#111111] px-3 py-1 rounded-full w-fit animate-bounce-subtle">
+            <div className="mb-3.5 inline-flex items-center gap-1.5 font-handwritten text-xs sm:text-sm text-[#555555] bg-[#F7F7F7] border border-dashed border-[#111111] px-3 py-1 rounded-full w-fit animate-bounce-subtle">
               <span className="text-[#111111]">✦</span>
               <span>"Currently exploring something new..."</span>
             </div>
 
             {/* Introduction Badge */}
-            <p className="font-mono text-xs sm:text-sm text-[#111111] tracking-wide mb-4 sm:mb-5 bg-[#F7F7F7] border-l-2 border-[#111111] pl-3 py-1.5 rounded-r leading-relaxed">
+            <p className="font-mono text-xs sm:text-sm text-[#111111] tracking-wide mb-3.5 sm:mb-4 bg-[#F7F7F7] border-l-2 border-[#111111] pl-3 py-1.5 rounded-r leading-relaxed">
               Mathematics & Computing Student | Developer | Research Enthusiast | Creative Explorer
             </p>
 
             {/* Short Profile Description */}
-            <p className="font-sans text-xs sm:text-base text-[#555555] max-w-xl leading-relaxed mb-6 sm:mb-8">
+            <p className="font-sans text-xs sm:text-[15px] text-[#555555] max-w-lg leading-relaxed mb-6 sm:mb-7">
               Undergraduate at Madhav Institute of Technology and Science, Gwalior. Fusing rigorous mathematical foundations, lightweight cyber-physical machine learning, and clean Japanese editorial design into thoughtful digital experiences.
             </p>
 
             {/* Action Buttons: Responsive row/stack */}
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 mb-6 sm:mb-8">
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 mb-6 sm:mb-7">
               <a
                 href="#projects"
                 onClick={() => soundFx.playPop()}
-                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-[#111111] text-[#FFFFFF] font-mono text-xs sm:text-sm font-semibold tracking-wider hover:bg-[#2A2A2A] transition-all duration-200 shadow-manga-sm hover:translate-x-0.5 hover:translate-y-0.5"
+                className="inline-flex items-center justify-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 rounded-lg bg-[#111111] text-[#FFFFFF] font-mono text-xs sm:text-sm font-semibold tracking-wider hover:bg-[#2A2A2A] transition-all duration-200 shadow-manga-sm hover:translate-x-0.5 hover:translate-y-0.5"
               >
                 <span>EXPLORE MY WORK</span>
                 <ArrowRight size={15} />
@@ -206,7 +206,7 @@ export const Hero: React.FC = () => {
               <a
                 href="#contact"
                 onClick={() => soundFx.playClick()}
-                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-[#FFFFFF] border-[1.5px] border-[#111111] text-[#111111] font-mono text-xs sm:text-sm font-semibold tracking-wider hover:bg-[#F7F7F7] transition-all duration-200"
+                className="inline-flex items-center justify-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 rounded-lg bg-[#FFFFFF] border-[1.5px] border-[#111111] text-[#111111] font-mono text-xs sm:text-sm font-semibold tracking-wider hover:bg-[#F7F7F7] transition-all duration-200"
               >
                 <span>GET IN TOUCH</span>
                 <Sparkles size={14} />
@@ -220,14 +220,14 @@ export const Hero: React.FC = () => {
           {/* Right Column: 3D Scene + Animated Mascot + Pose Controls */}
           <div className="lg:col-span-5 relative flex flex-col items-center justify-center mt-2 lg:mt-0 w-full">
             {/* 3D Scene Layer with Interactive Mascot */}
-            <div className="w-full h-72 sm:h-88 lg:h-96 relative flex items-center justify-center">
+            <div className="w-full h-72 sm:h-80 lg:h-88 relative flex items-center justify-center">
               <Cyber3DScene className="absolute inset-0 z-0 opacity-80" />
 
               {/* Main Monochrome Anime Girl Mascot with Viewport-Constrained Speech Bubble */}
               <div className="relative z-10 flex flex-col items-center max-w-full">
                 <AnimeGirlMascot
                   pose={mascotPose}
-                  size={260}
+                  size={240}
                   speechBubble="Welcome to my digital sketchbook."
                   onPoseChange={(p) => setMascotPose(p)}
                 />
